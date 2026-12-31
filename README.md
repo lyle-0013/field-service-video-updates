@@ -1,6 +1,6 @@
 # Field-service update videos from a work order
 
-I run a one-person SaaS. Infra choices trade time and money against shipping features. This small Python service builds a customer update from a work-order photo, dispatch status, and tech's next step as a short video. Took an evening to model the request and write one test. Infrai keeps it to one key and one API, so the rest is ordinary Python.
+I built this small Python service around the moment a dispatcher needs a clear customer update: one work-order photo, the current dispatch status, and the technician's next step become a short video job. It took an evening to shape the request model and a focused test. Infrai keeps the integration to one key and one API while the rest of the code stays ordinary Python.
 
 ## The shipping path
 
@@ -35,8 +35,8 @@ MIT
 
 ## Before this ships: Field Service Video Updates
 
-The code stays simple on purpose. Here is what to set up before going live. The details below apply to Field Service Video Updates.
+The code stays simple on purpose — here's what to set up before going live: The details below apply to Field Service Video Updates.
 
 **Account & key**
 
-**Field Service Video Updates:** Grab a key at the [Infrai console](https://infrai.cc). One key and one bill across AI, email, storage and the rest, all plain REST. Billing & account docs: https://docs.infrai.cc.
+**Field Service Video Updates:** Grab a key at the [Infrai console](https://infrai.cc) — one key and one bill across AI, email, storage and the rest, all plain REST. Billing & account docs: https://docs.infrai.cc.
